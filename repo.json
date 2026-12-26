@@ -1,0 +1,26 @@
+[
+  {
+    "Author": "maymakeit",
+    "Name": "GlamourLens",
+    "InternalName": "GlamourLens",
+    "AssemblyVersion": "0.2.0.0",
+    "Description": "Exposes a token-protected MCP endpoint on 127.0.0.1 for Claude Code / Codex CLI on the same machine. It reads gearsets, your current look, Glamour Dresser and Armoire, and your position, and can open Try On, set your map flag, snapshot Try On, or reload a Penumbra mod globally. It has no chat, action, movement, equip or purchase tools. Starts off every launch: /glens on.",
+    "ApplicableVersion": "any",
+    "RepoUrl": "https://github.com/maymakeit/GlamourLens",
+    "Tags": [
+      "glamour",
+      "map",
+      "mcp",
+      "ai"
+    ],
+    "DalamudApiLevel": 15,
+    "LoadRequiredState": 0,
+    "LoadSync": false,
+    "CanUnloadAsync": false,
+    "LoadPriority": 0,
+    "Punchline": "Let a local AI check glamours and flag your map. Localhost only.",
+    "AcceptsFeedback": true,
+    "DownloadLinkInstall": "https://github.com/maymakeit/GlamourLens/releases/download/v0.2.0.0/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/maymakeit/GlamourLens/releases/download/v0.2.0.0/latest.zip"
+  }
+]
